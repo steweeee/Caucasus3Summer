@@ -89,7 +89,13 @@
 
 ## Установка версии 0.1.1
 
-1. В [выпуске v0.1.1](https://github.com/steweeee/Caucasus3Summer/releases/tag/v0.1.1) скачайте в одну папку **все** файлы `Caucasus3Summer-0.1.1.7z.001`, `.002` и далее без пропусков. Полные тома по 2 047 МиБ. [Проверка SHA-256](docs/build.md#проверка-загрузки) помогает найти повреждённый том. Встроенные архивы GitHub **Source code** содержат инструменты и материалы сравнения.
+**Один архив из шести томов · 12,11 ГБ для загрузки · 27,27 ГБ после распаковки**
+
+[Том 001](https://github.com/steweeee/Caucasus3Summer/releases/download/v0.1.1/Caucasus3Summer-0.1.1.7z.001) · [Том 002](https://github.com/steweeee/Caucasus3Summer/releases/download/v0.1.1/Caucasus3Summer-0.1.1.7z.002) · [Том 003](https://github.com/steweeee/Caucasus3Summer/releases/download/v0.1.1/Caucasus3Summer-0.1.1.7z.003) · [Том 004](https://github.com/steweeee/Caucasus3Summer/releases/download/v0.1.1/Caucasus3Summer-0.1.1.7z.004) · [Том 005](https://github.com/steweeee/Caucasus3Summer/releases/download/v0.1.1/Caucasus3Summer-0.1.1.7z.005) · [Том 006](https://github.com/steweeee/Caucasus3Summer/releases/download/v0.1.1/Caucasus3Summer-0.1.1.7z.006) · [SHA-256](https://github.com/steweeee/Caucasus3Summer/releases/download/v0.1.1/SHA256SUMS.txt)
+
+Для загрузки всех томов одной командой с проверкой SHA-256 и возможностью продолжить прерванное скачивание см. [инструкцию для PowerShell 7](docs/build.md#загрузка-одной-командой). Для ручной установки выполните следующие шаги.
+
+1. В [выпуске v0.1.1](https://github.com/steweeee/Caucasus3Summer/releases/tag/v0.1.1) скачайте в одну папку **все шесть** файлов от `Caucasus3Summer-0.1.1.7z.001` до `.006`. Первые пять томов по 2 047 МиБ, последний 1,38 ГБ. [Проверка SHA-256](docs/build.md#проверка-загрузки) помогает найти повреждённый том. Встроенные архивы GitHub **Source code** содержат инструменты и материалы сравнения.
 2. Откройте в 7-Zip **только первый том .001** и распакуйте в пустую папку. Остальные части будут прочитаны автоматически. На распакованные файлы потребуется 27,27 ГБ плюс место для всех томов.
 3. Закройте Condor. Если одноимённая карта уже установлена, сохраните её отдельно. Перенесите каталог `Landscapes/Caucasus3Summer` в `Landscapes` игры. Проверьте путь `Landscapes/Caucasus3Summer/Caucasus3Summer.trn`. Перенесите `FlightPlans/Caucasus3Summer Gizel.fpl` в `FlightPlans`.
 4. Откройте **Free Flight → Load → Caucasus3Summer Gizel.fpl**. Карту также можно выбрать под именем **Caucasus3Summer**. Номер в INI карты записан как `0.11`.
