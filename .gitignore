@@ -1,0 +1,6 @@
+/work/
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.7z.*
