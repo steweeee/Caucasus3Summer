@@ -2,11 +2,11 @@
 # Загрузка шести томов карты. Возможна проверка уже скачанных файлов без сети.
 [CmdletBinding()]
 param(
-    [string] $Destination = (Join-Path $PWD 'Caucasus3Summer-0.1.1'),
+    [string] $Destination = (Join-Path $PWD 'Caucasus3Summer-0.12'),
     [switch] $VerifyOnly
 )
 $ErrorActionPreference = 'Stop'
-$base = 'https://github.com/steweeee/Caucasus3Summer/releases/download/v0.1.1'
+$base = 'https://github.com/steweeee/Caucasus3Summer/releases/download/v0.12'
 $manifest = Join-Path (Split-Path -Parent $PSScriptRoot) 'SHA256SUMS.txt'
 $files = @(Get-Content -LiteralPath $manifest -Encoding ascii)
 if ($files.Count -ne 6) { throw 'В ведомости должно быть шесть томов' }
@@ -17,14 +17,14 @@ if (-not $VerifyOnly) {
 $directory = Get-Item -LiteralPath $Destination
 if (-not $directory.PSIsContainer -or $directory.LinkType) { throw 'Выберите обычный каталог' }
 for ($i = 1; $i -le 6; $i++) {
-    $name = 'Caucasus3Summer-0.1.1.7z.{0:D3}' -f $i
+    $name = 'Caucasus3Summer-0.12.7z.{0:D3}' -f $i
     if ($files[$i - 1] -cnotmatch '^([a-f0-9]{64})  (.+)$' -or $Matches[2] -cne $name) {
         throw "Ошибка ведомости для $name"
     }
     $expected = $Matches[1]
     $target = Join-Path $directory.FullName $name
     $partial = $target + '.partial'
-    $size = if ($i -lt 6) { 2146435072 } else { 1382500963 }
+    $size = if ($i -lt 6) { 2146435072 } else { 1427380539 }
     if (-not (Test-Path -LiteralPath $target) -and -not $VerifyOnly) {
         Write-Output "Загрузка $i/6  $name"
         $download = Get-Item -LiteralPath $partial -Force -ErrorAction SilentlyContinue
